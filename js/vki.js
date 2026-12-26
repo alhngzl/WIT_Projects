@@ -21,6 +21,7 @@ function vkiHesapla(kilo, boy) {
     // Sonucu konsola yazdıralım
     console.log("Vücut Kitle Endeksiniz: " + yuvarlanmisVki);
     console.log("Durumunuz: " + durum);
+    console.log("---------------")
 }
 
 // Örnek kullanım: 70 kg, 1.75 metre
