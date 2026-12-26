@@ -7,7 +7,7 @@ function vkiHesapla(kilo, boy) {
     const yuvarlanmisVki = vki.toFixed(2);
 
     // Durumu belirleyelim
-    const durum = "";
+    let durum = "";
     if (vki < 18.5) {
         durum = "Zayıf";
     } else if (vki >= 18.5 && vki < 25) {
