@@ -4,7 +4,7 @@ function vkiHesapla(kilo, boy) {
     let vki = kilo / (boy * boy);
 
     // Sonucu virgülden sonra 2 basamak olacak şekilde yuvarlayalım
-    let yuvarlanmisVki = vki.toFixed(2);
+    const yuvarlanmisVki = vki.toFixed(2);
 
     // Durumu belirleyelim
     let durum = "";
